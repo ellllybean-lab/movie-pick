@@ -1,9 +1,8 @@
 import type { Movie } from "../types"; //  양식 타입 Movie 에서 가져오기
 import ironManPoster from "../images/ironman.png"; /// 사진불러오기
-import ironMan2Poster from "../images/ironman2.png"
-import avangersPoster from "../images/ironman2.png"
-import antmanPoster from "../images/ironman2.png"
-
+import ironMan2Poster from "../images/ironman2.png";
+import avangersPoster from "../images/avengers.png";
+import antmanPoster from "../images/antman.png";
 
 export const movies: Movie[] = [
   {
