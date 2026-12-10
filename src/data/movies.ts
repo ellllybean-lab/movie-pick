@@ -1,5 +1,9 @@
 import type { Movie } from "../types"; //  양식 타입 Movie 에서 가져오기
 import ironManPoster from "../images/ironman.png"; /// 사진불러오기
+import ironMan2Poster from "../images/ironman2.png"
+import avangersPoster from "../images/ironman2.png"
+import antmanPoster from "../images/ironman2.png"
+
 
 export const movies: Movie[] = [
   {
@@ -56,7 +60,7 @@ export const movies: Movie[] = [
     agerating: "12세이상관람",
     showstatus: "상영종료",
     runtime: 124,
-    poster: "",
+    poster: ironMan2Poster,
     synopsis:
       "정체를 공개한 토니 스타크는 슈트의 기술을 넘기라는 압박을 받는다. 그사이 스타크 가문에 원한을 품은 이반 반코가 습격을 한다.",
     cast: [],
@@ -68,7 +72,7 @@ export const movies: Movie[] = [
     agerating: "12세이상관람",
     showstatus: "상영종료",
     runtime: 143,
-    poster: "",
+    poster: avangersPoster,
     synopsis:
       "쉴드의 닉퓨티는 아이언맨과 캡틴아메리카 등 슈퍼히어로를 모아 각자의 능력을 살려 함께 싸운다",
     cast: [],
@@ -80,7 +84,7 @@ export const movies: Movie[] = [
     agerating: "12세이상관람",
     showstatus: "상영종료",
     runtime: 117,
-    poster: "",
+    poster: antmanPoster,
     synopsis:
       "출소한 스콧 랭은 과착자 행크 핌에게 몸을 작게 줄일 수 있는 슈트를 건내 받는다. 스콧은 호프의 도움으로 슈트 사용 법을 익히고, 대런 크로스의 연구 시설에 잠입할 계획을 세운다. ",
     cast: [],
