@@ -3,6 +3,7 @@ import MovieInfo from "./components/MovieInfo";
 import { movies } from "./data/movies";
 import Header from "./components/Header";
 import CastList from "./components/CastList";
+import ReviewList from "./components/ReviewList";
 
 export default function App() {
   // 아이언맨 꺼내기
@@ -16,6 +17,7 @@ export default function App() {
       <MovieInfo movie={mainMovie} />
       <Synopsis text={mainMovie.synopsis} />
       <CastList cast ={mainMovie.cast} />
+      <ReviewList reviews={mainMovie.review} />
     </main> 
   );
 }
